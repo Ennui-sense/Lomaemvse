@@ -1,0 +1,13 @@
+@use "../helpers/" as *;
+
+.menu {
+	&__list {
+		display: flex;
+		justify-content: space-between;
+	}
+
+	&__link {
+		font-weight: 700;
+		text-transform: uppercase;
+	}
+}

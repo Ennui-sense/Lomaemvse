@@ -1,0 +1,13 @@
+@use "../helpers/" as *;
+
+.button {
+	@include button-reset;
+	@include flex-center(true);
+
+	background-color: var(--color-light);
+	color: var(--color-dark);
+	border-radius: var(--border-radius);
+	height: var(--button-height);
+	padding-inline: rem(35);
+	font-weight: 600;
+}

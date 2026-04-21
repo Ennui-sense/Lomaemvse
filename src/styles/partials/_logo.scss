@@ -1,0 +1,13 @@
+@use "../helpers/" as *;
+
+.logo {
+	display: flex;
+	align-items: center;
+	column-gap: rem(30);
+
+	&__text {
+		font-weight: 800;
+		text-transform: uppercase;
+		max-width: rem(300);
+	}
+}

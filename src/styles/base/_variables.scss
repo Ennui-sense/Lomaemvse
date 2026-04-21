@@ -1,0 +1,30 @@
+@use "./../helpers" as *;
+
+:root {
+  --color-light: #fff;
+  --color-dark: #000;
+  --color-accent: #ffcd21;
+	--color-accent-alt: #ff7a00;
+
+  --font-family: "OpenSans", sans-serif;
+
+  --container-width: #{rem(1170)};
+  --container-padding-x: #{rem(20)};
+
+  --button-height: #{rem(50)};
+  --button-height-large: #{rem(45)};
+
+  --border: #{rem(4)} solid rgba(0, 0, 0, 0.2);
+
+  --border-radius: #{rem(25)};
+
+  --transition-duration: 0.25s;
+
+  // @include desktop {
+  //   --button-height: #{rem(60)};
+  // }
+
+  // @include mobile {
+  //   --button-height: #{rem(50)};
+  // }
+}
